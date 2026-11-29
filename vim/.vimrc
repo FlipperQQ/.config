@@ -1,7 +1,7 @@
 set encoding=utf-8
 inoremap <silent> jk <ESC>   
 vnoremap <silent> jk <ESC>   
-" ファイルを上書きする前にバックアップを作ることを無効化
+" バックアップを作ることを無効化
 set nowritebackup
 " ファイルを上書きする前にバックアップを作ることを無効化
 set nobackup
