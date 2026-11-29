@@ -40,13 +40,14 @@ set incsearch
 set hlsearch
 " ESC連打でハイライト解除
 nmap <Esc><Esc> :nohlsearch<CR><Esc>
+
 "----------------------------------------
 " 表示設定
 "----------------------------------------
-" ウィンドウの幅より長い行は折り返して次の行に続けて表示
-set wrap
 " ビープ音を消す
 set belloff=all
+" ウィンドウの幅より長い行は折り返して次の行に続けて表示
+set wrap
 " 対応する括弧やブレースを表示
 set showmatch matchtime=1
 " ウィンドウの右下にまだ実行していない入力中のコマンドを表示
@@ -79,13 +80,14 @@ set showmatch
 set smartindent
 " 不可視文字を可視化
 set list
-
-" 検索にマッチした行以外を折りたたむ(フォールドする)機能
+" 相対番号行表示
+set relativenumber
+" 行番号の表示
+" set number
+" 折りたたむ(フォールドする)機能非活性
 set nofoldenable
 " タイトルを表示
 set title
-" 行番号の表示
-set number
 " ヤンクでクリップボードにコピー
 set clipboard=unnamed,autoselect
 " シンタックスハイライト
