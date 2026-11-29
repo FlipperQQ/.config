@@ -9,8 +9,10 @@ set nobackup
 set noswapfile
 " 編集中のファイルが変更されたら自動で読み直す
 set autoread
-" vim の矩形選択で文字が無くても右へ進める, 通常は行末の文字までしか動かないカーソルが、文字の「もう1マス先（末尾）」まで進める
-set virtualedit=block, onemore
+" vim の矩形選択で文字が無くても右へ進める
+set virtualedit=block
+" 通常は行末の文字までしか動かないカーソルが、文字の「もう1マス先（末尾）」まで進める
+set virtualedit=onemore
 " 折り返し時に表示行単位での移動できるようにする
 nnoremap j gj
 nnoremap k gk
@@ -77,7 +79,6 @@ set showmatch
 set smartindent
 " 不可視文字を可視化
 set list
-set listchars=tab:»·,trail:·,eol:↲,extends:»,precedes:«,nbsp:%
 
 " 検索にマッチした行以外を折りたたむ(フォールドする)機能
 set nofoldenable
