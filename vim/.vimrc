@@ -1,7 +1,7 @@
 set encoding=utf-8
-inoremap <silent> jk <ESC>   
-vnoremap <silent> jk <ESC>   
-" バックアップを作ることを無効化
+inoremap <silent> jk <ESC>
+vnoremap <silent> jk <ESC>
+" ファイルを上書きする前にバックアップを作ることを無効化
 set nowritebackup
 " ファイルを上書きする前にバックアップを作ることを無効化
 set nobackup
@@ -40,14 +40,13 @@ set incsearch
 set hlsearch
 " ESC連打でハイライト解除
 nmap <Esc><Esc> :nohlsearch<CR><Esc>
-
 "----------------------------------------
 " 表示設定
 "----------------------------------------
-" ビープ音を消す
-set belloff=all
 " ウィンドウの幅より長い行は折り返して次の行に続けて表示
 set wrap
+" ビープ音を消す
+set belloff=all
 " 対応する括弧やブレースを表示
 set showmatch matchtime=1
 " ウィンドウの右下にまだ実行していない入力中のコマンドを表示
@@ -56,10 +55,6 @@ set showcmd
 set laststatus=2
 " コマンドラインの補完
 set wildmode=list:longest
-" 省略されずに表示
-set display=lastline
-" 行末のスペースを可視化
-set listchars=tab:^\ ,trail:~
 " コマンドラインの履歴を10000件保存する
 set history=10000
 " インデント幅
@@ -78,16 +73,13 @@ set guioptions+=R
 set showmatch
 " 改行時に入力された行の末尾に合わせて次の行のインデントを増減する
 set smartindent
-" 不可視文字を可視化
-set list
-" 相対番号行表示
-set relativenumber
-" 行番号の表示
-" set number
-" 折りたたむ(フォールドする)機能非活性
+
+" 検索にマッチした行以外を折りたたむ(フォールドする)機能
 set nofoldenable
 " タイトルを表示
 set title
+" 行番号の表示
+set relativenumber
 " ヤンクでクリップボードにコピー
 set clipboard=unnamed,autoselect
 " シンタックスハイライト
@@ -100,13 +92,13 @@ set whichwrap=b,s,h,l,<,>,[,],~
 set mouse=a
 
 " カッコの自動補完設定
-inoremap { {<CR>}<Left>
-inoremap ( ()<Left>
-inoremap [ []<Left>
+inoremap { {<CR><CR>}<Left>
+" inoremap ( ()<Left>
+" inoremap [ []<Left>
 
 " quotationの自動保補完設定
-inoremap ' ''<Left>
-inoremap " ""<Left>
+" inoremap ' ''<Left>
+" inoremap " ""<Left>
 
 " どのモードでも常に固定ブロック型（非点滅）にする例
 let &t_SI = "\e[2 q"
